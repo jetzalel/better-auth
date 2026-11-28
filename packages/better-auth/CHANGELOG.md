@@ -1,5 +1,20 @@
 # better-auth
 
+## 1.7.30
+
+### Patch Changes
+
+- [#13027](https://github.com/better-auth/better-auth/pull/13027) [`bb3c77a`](https://github.com/better-auth/better-auth/commit/bb3c77a8736673b608a7559514a5c8e8b428dae9) Thanks [@bytaesu](https://github.com/bytaesu)! - Admin `updateUser` no longer rejects a user's unchanged username as already taken when the username plugin is enabled. Giving another user the acting admin's username now returns `USERNAME_IS_ALREADY_TAKEN` instead of a database error.
+
+- Updated dependencies []:
+  - @better-auth/core@1.7.30
+  - @better-auth/drizzle-adapter@1.7.30
+  - @better-auth/kysely-adapter@1.7.30
+  - @better-auth/memory-adapter@1.7.30
+  - @better-auth/mongo-adapter@1.7.30
+  - @better-auth/prisma-adapter@1.7.30
+  - @better-auth/telemetry@1.7.30
+
 ## 1.7.29
 
 ### Patch Changes
